@@ -1,5 +1,5 @@
 .perfil-container {
-  background-color: #f9d9c4;
+  background-color: #f9d9c4 !important; /* Força o fundo pêssego idêntico ao da Home */
   min-height: 100vh;
   display: flex;
   justify-content: center;
@@ -18,10 +18,10 @@
 }
 
 .perfil-card h2 {
-  color: #b35d8d;
+  color: #b35d8d; /* Rosa intenso oficial */
   font-family: 'Poppins', sans-serif;
   font-weight: 700;
-  margin-bottom: 30px;
+  margin-bottom: 25px;
 }
 
 .perfil-info {
@@ -44,13 +44,20 @@
 
 .perfil-btn {
   background-color: #b35d8d;
-  color: #ffffff;
+  color: #fff;
   border: none;
   border-radius: 8px;
   padding: 12px 20px;
   cursor: pointer;
-  font-family: 'Poppins', sans-serif;
+  width: 100%;
   font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.perfil-btn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 .perfil-btn-outline {
@@ -58,8 +65,15 @@
   color: #b35d8d;
   border: 2px solid #b35d8d;
   border-radius: 8px;
-  padding: 10px 20px;
+  padding: 12px 20px;
   cursor: pointer;
-  font-family: 'Poppins', sans-serif;
+  width: 100%;
   font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.perfil-btn-outline:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }

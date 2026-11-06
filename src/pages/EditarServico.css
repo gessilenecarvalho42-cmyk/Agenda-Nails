@@ -1,0 +1,97 @@
+.editar-servico {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 16px;
+  background: #fdf4f5;
+  font-family: "Poppins", sans-serif;
+}
+
+.editar-servico-card {
+  width: 100%;
+  max-width: 500px;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.editar-servico-card h1 {
+  text-align: center;
+  color: #ad6680;
+  margin-bottom: 10px;
+}
+
+.editar-servico-card .subtitulo {
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.form-editar-servico {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-editar-servico label {
+  color: #6b4b57;
+  font-weight: 600;
+}
+
+.form-editar-servico input,
+.form-editar-servico textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e8cbd5;
+  border-radius: 9px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.form-editar-servico input:focus,
+.form-editar-servico textarea:focus {
+  border-color: #d889a6;
+}
+
+.form-editar-servico textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.form-editar-servico button {
+  padding: 13px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 9px;
+  background: #d889a6;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form-editar-servico button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form-editar-servico .botao-voltar {
+  background: #ead8d0;
+  color: #684e45;
+}
+
+.mensagem-erro {
+  color: #c62828;
+  text-align: center;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .editar-servico-card {
+    padding: 24px 18px;
+  }
+}

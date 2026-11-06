@@ -1,84 +1,107 @@
+/* ======== TELA DE SERVIÇOS ======== */
 .servicos-manicure {
   min-height: 100vh;
-  background: #f8dce8;
+  background-color: #f9d9c4;
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 30px 20px;
-  font-family: "Poppins", sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
 }
 
+/* ======== CARTÃO ======== */
 .servicos-card {
   width: 100%;
-  max-width: 500px;
-  background: white;
+  max-width: 450px;
+  background-color: #ffffff;
   border-radius: 20px;
   padding: 30px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  box-sizing: border-box;
 }
 
+/* ======== TÍTULO ======== */
 .servicos-card h1 {
-  text-align: center;
-  color: #c94f7c;
+  color: #b35d8d;
+  font-family: 'Poppins', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
   margin-bottom: 8px;
 }
 
+/* ======== SUBTÍTULO ======== */
 .subtitulo {
-  text-align: center;
-  color: #666;
+  color: #555555;
   margin-bottom: 25px;
+  font-size: 15px;
 }
 
-.form-servico {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.form-servico label {
-  font-weight: 600;
-  color: #555;
-  margin-top: 8px;
-}
-
-.form-servico input,
-.form-servico textarea {
+/* ======== BOTÃO ADICIONAR SERVIÇO ======== */
+.botao-adicionar {
   width: 100%;
-  padding: 12px;
-  border: 1px solid #ddd;
-  border-radius: 10px;
-  box-sizing: border-box;
-  font-family: inherit;
-}
-
-.form-servico textarea {
-  min-height: 90px;
-  resize: vertical;
-}
-
-.form-servico button {
-  margin-top: 20px;
-  padding: 13px;
+  background-color: #b35d8d;
+  color: #ffffff;
   border: none;
-  border-radius: 10px;
-  background: #d86b96;
-  color: white;
+  border-radius: 8px;
+  padding: 12px;
+  font-family: 'Poppins', sans-serif;
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 500;
   cursor: pointer;
+  transition: background-color 0.2s ease,
+              transform 0.2s ease;
 }
 
+.botao-adicionar:hover {
+  background-color: #94466f;
+  transform: scale(1.02);
+}
+
+/* ======== LISTA DE SERVIÇOS ======== */
 .lista-servicos {
   margin-top: 30px;
   padding-top: 20px;
-  border-top: 1px solid #eee;
+  border-top: 1px solid #f0d9e4;
+  text-align: left;
 }
 
 .lista-servicos h2 {
-  color: #c94f7c;
-  font-size: 20px;
+  color: #b35d8d;
 }
 
 .lista-servicos p {
-  color: #777;
+  color: #555555;
+  font-size: 14px;
+}
+
+/* ======== BOTÃO VOLTAR ======== */
+.botao-voltar {
+  width: 100%;
+  background-color: #ffffff;
+  color: #b35d8d;
+  border: 2px solid #b35d8d;
+  border-radius: 8px;
+  padding: 12px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.2s ease,
+              color 0.2s ease;
+}
+
+.botao-voltar:hover {
+  background-color: #f9d9c4;
+  color: #94466f;
+  border-color: #94466f;
+}
+
+/* ======== CELULARES ======== */
+@media (max-width: 480px) {
+  .servicos-card {
+    padding: 25px;
+  }
 }

@@ -13,77 +13,38 @@ import PainelManicure from "./pages/PainelManicure";
 import AgendamentosManicure from "./pages/AgendamentosManicure";
 import ServicosManicure from "./pages/ServicosManicure";
 import AdicionarServico from "./pages/AdicionarServico";
+import EditarServico from "./pages/EditarServico";
 import PerfilManicure from "./pages/PerfilManicure";
 import EditarPerfilManicure from "./pages/EditarPerfilManicure";
+import MinhaDisponibilidade from "./pages/MinhaDisponibilidade";
+import Notificacoes from "./pages/Notificacoes";
+import AvaliacoesManicure from "./pages/AvaliacaoManicure";
 
 function App() {
   return (
     <BrowserRouter>
       <Routes>
-
-        {/* Área da cliente */}
         <Route path="/" element={<BoasVindas />} />
-
         <Route path="/login" element={<Login />} />
-
-        <Route
-          path="/cadastrocliente"
-          element={<CadastroCliente />}
-        />
+        <Route path="/cadastrocliente" element={<CadastroCliente />} />
 
         <Route path="/home" element={<Home />} />
+        <Route path="/agendamento" element={<Agendamento />} />
+        <Route path="/confirmar" element={<ConfirmarAgendamento />} />
+        <Route path="/meusagendamentos" element={<MeusAgendamentos />} />
+        <Route path="/perfil" element={<Perfil />} />
 
-        <Route
-          path="/agendamento"
-          element={<Agendamento />}
-        />
+        <Route path="/painelmanicure" element={<PainelManicure />} />
+        <Route path="/agendamentosmanicure" element={<AgendamentosManicure />} />
+        <Route path="/servicosmanicure" element={<ServicosManicure />} />
+        <Route path="/adicionarservico" element={<AdicionarServico />} />
+        <Route path="/editarservico/:id" element={<EditarServico />} />
+        <Route path="/perfilmanicure" element={<PerfilManicure />} />
+        <Route path="/editarperfilmanicure" element={<EditarPerfilManicure />} />
+        <Route path="/minhadisponibilidade" element={<MinhaDisponibilidade />} />
 
-        <Route
-          path="/confirmar"
-          element={<ConfirmarAgendamento />}
-        />
-
-        <Route
-          path="/meusagendamentos"
-          element={<MeusAgendamentos />}
-        />
-
-        <Route
-          path="/perfil"
-          element={<Perfil />}
-        />
-
-        {/* Área da manicure */}
-        <Route
-          path="/painelmanicure"
-          element={<PainelManicure />}
-        />
-
-        <Route
-          path="/agendamentosmanicure"
-          element={<AgendamentosManicure />}
-        />
-
-        <Route
-          path="/servicosmanicure"
-          element={<ServicosManicure />}
-        />
-
-        <Route
-          path="/adicionarservico"
-          element={<AdicionarServico />}
-        />
-
-        <Route
-          path="/perfilmanicure"
-          element={<PerfilManicure />}
-        />
-
-        <Route
-          path="/editarperfilmanicure"
-          element={<EditarPerfilManicure />}
-        />
-
+        <Route path="/notificacoes" element={<Notificacoes />} />
+        <Route path="/avaliacoesmanicure" element={<AvaliacoesManicure />} />
       </Routes>
     </BrowserRouter>
   );

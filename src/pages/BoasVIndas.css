@@ -1,68 +1,78 @@
-.boas-vindas {
-  background-color: #f9d9c4; /* tom rosa claro */
+.perfil-container {
+  background-color: #f9d9c4; /* Fundo pêssego igual ao da Home e Boas-Vindas */
   height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-.card {
+.perfil-card {
   background-color: #ffffff;
   padding: 40px;
   border-radius: 20px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   text-align: center;
+  width: 100%;
+  max-width: 400px;
 }
 
-.logo {
-  width: 120px;
-  margin-bottom: 20px;
-}
-
-h1 {
-  color: #b35d8d; /* rosa mais intenso */
+.perfil-card h2 {
+  color: #b35d8d; /* Rosa mais intenso oficial */
   font-family: 'Poppins', sans-serif;
   font-weight: 700;
-}
-
-p {
-  color: #555;
   margin-bottom: 20px;
-  font-size: 16px;
 }
 
-.btn {
+.perfil-info {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.perfil-info p {
+  color: #555;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  margin: 12px 0;
+}
+
+.perfil-botoes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.perfil-btn {
   background-color: #b35d8d;
   color: #fff;
   border: none;
   border-radius: 8px;
   padding: 10px 20px;
   cursor: pointer;
-  margin: 5px;
+  width: 100%;
   font-weight: 500;
+  font-family: 'Poppins', sans-serif;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.btn:hover {
-  transform: scale(1.05);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+.perfil-btn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
-.btn-outline {
+.perfil-btn-outline {
   background-color: transparent;
   color: #b35d8d;
   border: 2px solid #b35d8d;
   border-radius: 8px;
   padding: 10px 20px;
   cursor: pointer;
-  margin: 5px;
+  width: 100%;
   font-weight: 500;
+  font-family: 'Poppins', sans-serif;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.btn-outline:hover {
-  transform: scale(1.05);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+.perfil-btn-outline:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
-
- 

@@ -1,9 +1,13 @@
 .container-agendamento {
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
   background-color: #f7d7c4;
-  height: 100vh;
+  min-height: 100vh;
+  height: auto;
+  box-sizing: border-box;
+  padding: 24px 12px;
+  overflow-y: auto;
 }
 
 .card-agendamento {
@@ -12,41 +16,45 @@
   background-color: white;
   border-radius: 10px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-  padding: 15px;          /* menos espaço interno */
-  width: 90%;
-  max-width: 380px;       /* largura boa */
-  gap: 10px;              /* menos espaço entre elementos */
+  padding: 15px;
+  width: 100%;
+  max-width: 380px;
+  box-sizing: border-box;
+  gap: 10px;
+  margin: auto 0;
 }
 
 .titulo {
   color: #b35c7a;
   font-size: 22px;
-  margin-bottom: 6px;     /* reduz espaço abaixo do título */
+  margin-bottom: 6px;
   text-align: center;
 }
 
 .agendamento-item {
   background: #f9f9f9;
   border-radius: 8px;
-  padding: 8px;           /* menos espaço interno nos cards */
+  padding: 10px;
   text-align: left;
+  overflow-wrap: anywhere;
 }
 
 .agendamento-item h3 {
   color: #b35c7a;
-  margin-bottom: 4px;     /* menos espaço abaixo do subtítulo */
+  margin-bottom: 4px;
   font-size: 18px;
 }
 
 .acoes {
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
   margin-top: 6px;
 }
 
 .btn-reagendar,
 .btn-cancelar {
-  padding: 5px 10px;      /* botões mais compactos */
+  padding: 7px 10px;
   font-size: 0.85rem;
   border-radius: 4px;
   border: none;
@@ -80,8 +88,4 @@
   border-radius: 4px;
   cursor: pointer;
   font-size: 0.9rem;
-}
-
-.btn-voltar:hover {
-  background-color: #a04e6b;
 }

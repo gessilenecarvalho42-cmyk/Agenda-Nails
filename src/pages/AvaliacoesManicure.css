@@ -1,0 +1,70 @@
+.container-avaliacoes {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px 16px;
+  background: #fdf4f5;
+  font-family: "Poppins", sans-serif;
+}
+
+.card-avaliacoes {
+  width: 100%;
+  max-width: 400px;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.card-avaliacoes h1 {
+  text-align: center;
+  color: #ad6680;
+  margin-bottom: 10px;
+}
+
+.card-avaliacoes > p {
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.avaliacao-item {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 12px;
+  background: #fdf4f5;
+  border: 1px solid #e8cbd5;
+}
+
+.avaliacao-item h3 {
+  color: #d889a6;
+  margin-top: 0;
+}
+
+.avaliacao-item p {
+  color: #6b4b57;
+}
+
+.card-avaliacoes button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 9px;
+  background: #d889a6;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.card-avaliacoes button:hover {
+  background: #ad6680;
+}
+
+@media (max-width: 600px) {
+  .card-avaliacoes {
+    padding: 24px 18px;
+  }
+}

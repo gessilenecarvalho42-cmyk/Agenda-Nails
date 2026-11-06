@@ -1,28 +1,36 @@
+/* ======== EDITAR PERFIL DA MANICURE ======== */
 .editar-perfil-manicure {
   min-height: 100vh;
-  background: #f8dce8;
+  background: #f9d9c4;
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 30px 20px;
   font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
 }
 
+/* ======== CARTÃO ======== */
 .editar-perfil-card {
   width: 100%;
   max-width: 500px;
-  background: white;
+  background: #ffffff;
   border-radius: 20px;
   padding: 30px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  box-sizing: border-box;
 }
 
+/* ======== TÍTULO ======== */
 .editar-perfil-card h1 {
   text-align: center;
-  color: #c94f7c;
+  color: #b35d8d;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
   margin-bottom: 25px;
 }
 
+/* ======== FORMULÁRIO ======== */
 .form-perfil {
   display: flex;
   flex-direction: column;
@@ -31,7 +39,7 @@
 
 .form-perfil label {
   font-weight: 600;
-  color: #555;
+  color: #555555;
   margin-top: 8px;
 }
 
@@ -40,9 +48,11 @@
   width: 100%;
   padding: 12px;
   border: 1px solid #ddd;
-  border-radius: 10px;
+  border-radius: 8px;
   box-sizing: border-box;
   font-family: inherit;
+  font-size: 14px;
+  outline-color: #b35d8d;
 }
 
 .form-perfil textarea {
@@ -50,20 +60,45 @@
   resize: vertical;
 }
 
+/* ======== BOTÃO SALVAR ======== */
 .form-perfil button {
   width: 100%;
   padding: 13px;
   margin-top: 15px;
   border: none;
-  border-radius: 10px;
-  background: #d86b96;
-  color: white;
+  border-radius: 8px;
+  background: #b35d8d;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 500;
   cursor: pointer;
+  transition: background-color 0.2s ease,
+              transform 0.2s ease;
 }
 
+.form-perfil button:hover {
+  background: #94466f;
+  transform: scale(1.01);
+}
+
+/* ======== BOTÃO VOLTAR ======== */
 .form-perfil .botao-voltar {
-  background: #999;
+  background: #ffffff;
+  color: #b35d8d;
+  border: 2px solid #b35d8d;
   margin-top: 5px;
+}
+
+.form-perfil .botao-voltar:hover {
+  background: #f9d9c4;
+  color: #94466f;
+  border-color: #94466f;
+}
+
+/* ======== CELULARES ======== */
+@media (max-width: 480px) {
+  .editar-perfil-card {
+    padding: 25px;
+  }
 }

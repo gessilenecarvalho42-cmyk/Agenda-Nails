@@ -15,8 +15,20 @@ export default function PainelManicure() {
           Meus agendamentos
         </button>
 
+        <button onClick={() => navigate("/avaliacoesmanicure")}>
+          Minhas avaliações
+        </button>
+
+        <button onClick={() => navigate("/notificacoes")}>
+          Minhas notificações
+        </button>
+
         <button onClick={() => navigate("/servicosmanicure")}>
           Meus serviços
+        </button>
+
+        <button onClick={() => navigate("/minhadisponibilidade")}>
+          Minha disponibilidade
         </button>
 
         <button onClick={() => navigate("/perfilmanicure")}>
