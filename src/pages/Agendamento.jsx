@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
-import axios from "axios";
+import api from "../services/api";
 import "./Agendamento.css";
 
 export default function Agendamento() {
@@ -36,8 +36,8 @@ export default function Agendamento() {
 
         const [respostaManicures, respostaServicos] =
           await Promise.all([
-            axios.get("http://127.0.0.1:8000/api/manicures/"),
-            axios.get("http://127.0.0.1:8000/api/services/"),
+            api.get("/manicures/"),
+            api.get("/services/"),
           ]);
 
         setManicures(
@@ -80,16 +80,13 @@ export default function Agendamento() {
         setErro("");
         setHorarios([]);
 
-        const resposta = await axios.get(
-          "http://127.0.0.1:8000/api/availability/slots",
-          {
-            params: {
-              manicure_id: manicureId,
-              service_id: serviceId,
-              data,
-            },
-          }
-        );
+        const resposta = await api.get("/availability/slots", {
+          params: {
+            manicure_id: manicureId,
+            service_id: serviceId,
+            data,
+          },
+        });
 
         setHorarios(
           Array.isArray(resposta.data) ? resposta.data : []
